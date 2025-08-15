@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "AzFunctionsMCP": {
+      "type": "sse",
+      "url": "http://localhost:{PORT}/runtime/webhooks/mcp/sse"
+    }
+  }
+}
